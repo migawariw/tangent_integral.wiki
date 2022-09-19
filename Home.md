@@ -40,4 +40,23 @@ Welcome to the tangent_integral wiki!
 
 [tangent_integral.pdf](https://github.com/migawariw/tangent_integral/files/9595774/tangent_integral.pdf)
 
+[tangent_integral-1.pdf](https://github.com/migawariw/tangent_integral/files/9595851/tangent_integral-1.pdf)
+[tangent_integral-2.pdf](https://github.com/migawariw/tangent_integral/files/9595852/tangent_integral-2.pdf)
+[tangent_integral-3.pdf](https://github.com/migawariw/tangent_integral/files/9595853/tangent_integral-3.pdf)
+[tangent_integral-4.pdf](https://github.com/migawariw/tangent_integral/files/9595854/tangent_integral-4.pdf)
+[tangent_integral-5.pdf](https://github.com/migawariw/tangent_integral/files/9595855/tangent_integral-5.pdf)
+[tangent_integral-6.pdf](https://github.com/migawariw/tangent_integral/files/9595856/tangent_integral-6.pdf)
+[tangent_integral-7.pdf](https://github.com/migawariw/tangent_integral/files/9595858/tangent_integral-7.pdf)
+[tangent_integral-8.pdf](https://github.com/migawariw/tangent_integral/files/9595859/tangent_integral-8.pdf)
+[tangent_integral-9.pdf](https://github.com/migawariw/tangent_integral/files/9595860/tangent_integral-9.pdf)
+[tangent_integral-10.pdf](https://github.com/migawariw/tangent_integral/files/9595861/tangent_integral-10.pdf)
+[tangent_integral-11.pdf](https://github.com/migawariw/tangent_integral/files/9595862/tangent_integral-11.pdf)
+[tangent_integral-12.pdf](https://github.com/migawariw/tangent_integral/files/9595863/tangent_integral-12.pdf)
+[tangent_integral-13.pdf](https://github.com/migawariw/tangent_integral/files/9595864/tangent_integral-13.pdf)
+[tangent_integral-14.pdf](https://github.com/migawariw/tangent_integral/files/9595865/tangent_integral-14.pdf)
+[tangent_integral-15.pdf](https://github.com/migawariw/tangent_integral/files/9595866/tangent_integral-15.pdf)
+[tangent_integral-16.pdf](https://github.com/migawariw/tangent_integral/files/9595867/tangent_integral-16.pdf)
+[tangent_integral-17.pdf](https://github.com/migawariw/tangent_integral/files/9595868/tangent_integral-17.pdf)
+
+
 
