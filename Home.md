@@ -19,6 +19,7 @@ Welcome to the tangent_integral wiki!
 
 
 
+
 [tangent_integral-1.pdf](https://github.com/migawariw/tangent_integral/files/9595759/tangent_integral-1.pdf)
 [tangent_integral-2.pdf](https://github.com/migawariw/tangent_integral/files/9595760/tangent_integral-2.pdf)
 [tangent_integral-3.pdf](https://github.com/migawariw/tangent_integral/files/9595761/tangent_integral-3.pdf)
@@ -58,5 +59,6 @@ Welcome to the tangent_integral wiki!
 [tangent_integral-16.pdf](https://github.com/migawariw/tangent_integral/files/9595867/tangent_integral-16.pdf)
 [tangent_integral-17.pdf](https://github.com/migawariw/tangent_integral/files/9595868/tangent_integral-17.pdf)
 
+[tangent-2.pdf](https://github.com/migawariw/tangent_integral/files/9595893/tangent-2.pdf)
 
 
